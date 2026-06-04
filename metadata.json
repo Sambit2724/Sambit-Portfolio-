@@ -1,0 +1,6 @@
+{
+  "name": "Sambit Maharana Portfolio",
+  "description": "Interactive 3D Embedded Systems Portfolio for Sambit Maharana - Firmware, ARM, STM32, and Embedded Linux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
